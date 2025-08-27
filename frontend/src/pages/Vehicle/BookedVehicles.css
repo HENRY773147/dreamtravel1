@@ -1,0 +1,84 @@
+.booked-container {
+  max-width: 1300px;
+  margin: 40px auto;
+  padding: 0 25px;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  padding-top: 80px;
+}
+
+.page-title {
+  margin-bottom: 25px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.booked-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+.booked-table th,
+.booked-table td {
+  padding: 10px 14px;
+  text-align: center;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.booked-table th {
+  background: #212529;
+  color: #fff;
+  font-weight: 600;
+}
+
+.booked-table tbody tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+/* row becomes light-red when returned */
+.row-returned {
+  background: #a5a5a5 !important;
+  color: #121312;
+}
+
+.btn-return {
+  padding: 5px 12px;
+  font-size: 13px;
+  border: none;
+  border-radius: 4px;
+  background: #28a745;
+  color: #fff;
+  cursor: pointer;
+  margin-top: 1px;
+}
+
+.btn-return[disabled],
+.btn-return:disabled {
+  background: #6c757d;
+  cursor: default;
+}
+
+.btn-return:hover:not([disabled]) {
+  background: #218838;
+}
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 20px;
+}
+
+.booked-table {
+  min-width: 100px; /* Add this line */
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background: #fff;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}

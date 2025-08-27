@@ -1,0 +1,100 @@
+.booked-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 60px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7fa;
+  border-radius: 12px;
+  margin-top: -30px;
+}
+
+.page-title {
+  font-size: 26px;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #2c3e50;
+  
+}
+
+.table-responsive {
+  overflow-x: auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.booked-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.booked-table th, .booked-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #e6e6e6;
+}
+
+.booked-table th {
+  background: #34495e;
+  color: white;
+}
+
+.booked-table tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.guide-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 5px;
+}
+
+.badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  color: white;
+}
+
+.badge-pending {
+  background-color: #f39c12;
+}
+
+.badge-completed {
+  background-color: #27ae60;
+}
+
+.badge-cancelled {
+  background-color: #c0392b;
+}
+
+.btn-update {
+  padding: 6px 10px;
+  font-size: 13px;
+  border: none;
+  border-radius: 5px;
+  margin: 2px;
+  color: white;
+  cursor: pointer;
+}
+
+.btn-update.success {
+  background: #28a745;
+}
+
+.btn-update.danger {
+  background: #dc3545;
+}
+
+.status-text {
+  text-align: center;
+  font-size: 18px;
+  color: #333;
+}
+
+.status-text.error {
+  color: red;
+}

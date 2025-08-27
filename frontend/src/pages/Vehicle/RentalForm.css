@@ -1,0 +1,84 @@
+/*body {
+  background-color: #70b3ee;  
+  margin: 0;  
+  padding: 0;
+  font-family: Arial, sans-serif;
+}*/
+
+.rental-form-page {
+  background-color: #69abe0;  
+  min-height: 100vh;           
+  padding: 2rem;
+  box-sizing: border-box;
+}
+
+.rental-form-container {
+  max-width: 600px;
+  margin: 100px auto 40px;
+  padding: 2rem;
+  background: #d6d6d8;
+
+backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  
+}
+
+.rental-form h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.cart-summary {
+  margin-top: 20px;
+}
+
+.cart-summary-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.cart-summary-item img {
+  width: 60px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.total {
+  font-size: 18px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.confirm-btn {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}

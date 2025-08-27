@@ -1,0 +1,90 @@
+/* Center the page content 
+body {
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}*/
+
+.weather-page {
+  background: linear-gradient(to right, #a1c4fd, #c2e9fb);
+  min-height: 100vh;
+  padding: 2rem;
+ 
+}
+
+
+/* Input styling */
+input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0, 123, 255, 0.4);
+}
+
+/* Spinner center alignment */
+.spinner-wrapper {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Weather card */
+.card {
+  background-color: #ffffffee;
+  transition: transform 0.2s ease;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Weather icon */
+.card img {
+  width: 100px;
+  height: 100px;
+}
+
+/* Text styling */
+.card div {
+  font-size: 16px;
+}
+
+h3 {
+  font-weight: 600;
+  color: #333;
+}
+
+/* Error text */
+.text-danger {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.weather-content {
+  margin-top: 30px; /* ⬇️ Push content down a bit */
+}
+
+.search-row {
+  display: inline-flex;
+  align-items: center; /* aligns vertically */
+  gap: 10px; /* optional spacing between input and button */
+}
+
+.search-row button {
+  height: 38px; /* Make the button match input height */
+  padding-top: 2px;
+  padding-bottom: 0;
+  line-height: 1; /* Helps center the text vertically */
+  margin-top: 2px;
+}

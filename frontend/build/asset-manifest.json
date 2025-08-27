@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main.css": "/static/css/main.bee1f8f6.css",
+    "main.js": "/static/js/main.f72834f3.js",
+    "static/media/switzerland.jpg": "/static/media/switzerland.9f22b48202bc56fbe6f1.jpg",
+    "static/media/travel.jpg": "/static/media/travel.803bbc4b9361cef7e7cb.jpg",
+    "static/media/service.jpg": "/static/media/service.cf9e9aa578b6f248e629.jpg",
+    "static/media/germany.jpg": "/static/media/germany.737b72cfb07b29d5895b.jpg",
+    "static/media/mountain2.jpg": "/static/media/mountain2.e6cd3ac76a1dfe35973d.jpg",
+    "static/media/fa-solid-900.ttf": "/static/media/fa-solid-900.2582b0e4bcf85eceead0.ttf",
+    "static/media/contact.jpg": "/static/media/contact.55840ae48918c7f21573.jpg",
+    "static/media/mountain1.jpg": "/static/media/mountain1.1e184061d82412bcaa18.jpg",
+    "static/media/fa-brands-400.ttf": "/static/media/fa-brands-400.1815e00441357e01619e.ttf",
+    "static/media/mountain4.jpg": "/static/media/mountain4.1ad50fd8b27eac1c8575.jpg",
+    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.2463b90d9a316e4e5294.woff2",
+    "static/media/norway.jpg": "/static/media/norway.e67b09993613a5a1c425.jpg",
+    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.c210719e60948b211a12.woff2",
+    "static/media/pngt.jpg": "/static/media/pngt.20af24d5658bc7bada2b.jpg",
+    "static/media/istockphoto.jpg": "/static/media/istockphoto.5ff89c8451ef981270ac.jpg",
+    "static/media/fa-regular-400.ttf": "/static/media/fa-regular-400.914997e1bdfc990d0897.ttf",
+    "static/media/istockphoto1.jpg": "/static/media/istockphoto1.4b7554a805b33dfdeefd.jpg",
+    "static/media/taxi3.jpg": "/static/media/taxi3.c27aae8b956ba4b7e576.jpg",
+    "static/media/image3.jpg": "/static/media/image3.29c5df7df5e1a5650ae0.jpg",
+    "static/media/mountain3.jpg": "/static/media/mountain3.381be339766982995561.jpg",
+    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.89999bdf5d835c012025.woff2",
+    "static/media/fa-v4compatibility.ttf": "/static/media/fa-v4compatibility.da94ef451f4969af06e6.ttf",
+    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.ea8f94e1d22e0d35ccd4.woff2",
+    "index.html": "/index.html",
+    "main.bee1f8f6.css.map": "/static/css/main.bee1f8f6.css.map",
+    "main.f72834f3.js.map": "/static/js/main.f72834f3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bee1f8f6.css",
+    "static/js/main.f72834f3.js"
+  ]
+}

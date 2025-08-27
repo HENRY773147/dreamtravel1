@@ -1,0 +1,114 @@
+/* Container & Background */
+.sri-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 2rem;
+  background: linear-gradient(135deg, #c2e9fb, #a1c4fd, #c2f0c2);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Header */
+.sri-header {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #1a1a1a;
+  text-align: center;
+  margin-bottom: 1rem;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+  animation: fadeInDown 1s ease forwards;
+}
+
+.sri-subheader {
+  max-width: 800px;
+  text-align: center;
+  color: #333;
+  font-size: 1.3rem;
+  margin-bottom: 4rem;
+  line-height: 1.8;
+  animation: fadeIn 1.2s ease forwards;
+}
+
+/* Cards Grid */
+.sri-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Individual Card */
+.sri-card {
+  background: #ffffffcc;
+  border-radius: 2rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.sri-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Icon Styling & Floating Animation */
+.sri-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+.icon-0 { color: #facc15; } /* yellow */
+.icon-1 { color: #22c55e; } /* green */
+.icon-2 { color: #ef4444; } /* red */
+.icon-3 { color: #3b82f6; } /* blue */
+
+.sri-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.sri-desc {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Footer */
+.sri-footer {
+  margin-top: 4rem;
+  font-size: 1.3rem;
+  color: #1a1a1a;
+  text-align: center;
+  animation: fadeIn 2s ease forwards;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  0% { opacity: 0; transform: translateY(-30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* Responsive Typography */
+@media (max-width: 768px) {
+  .sri-header { font-size: 3rem; }
+  .sri-subheader { font-size: 1.1rem; }
+}
